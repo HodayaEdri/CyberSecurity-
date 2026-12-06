@@ -1,0 +1,14 @@
+{
+  "T1566": {
+    "tactic": "Initial Access (TA0001)",
+    "technique": "Phishing (T1566)",
+    "sub_techniques": {
+      "T1566.001": "Spearphishing Attachment",
+      "T1566.002": "Spearphishing Link"
+    }
+  },
+  "Prompt_Injection": {
+    "tactic": "Defense Evasion (TA0005)",
+    "technique": "Impair Defenses / Masquerading (T1562 / T1036)"
+  }
+}

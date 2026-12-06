@@ -1,0 +1,9 @@
+transformers
+datasets
+accelerate
+scikit-learn
+shap
+umap-learn
+streamlit
+requests
+python-dotenv
