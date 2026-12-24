@@ -1,0 +1,152 @@
+[
+  {
+    "id": "AI-PHISH-01",
+    "label": 1,
+    "text": "Hi Sarah, following up on our Q4 vendor onboarding review. Could you confirm the updated ACH routing details via our secure supplier portal before 4 PM today so the settlement is not delayed? Best, Michael."
+  },
+  {
+    "id": "AI-PHISH-02",
+    "label": 1,
+    "text": "Dear Colleague, as part of our annual SSO certificate rotation, all remote employees are requested to re-authenticate their corporate workspace session at https://sso-auth-workspace.com/renew before Friday."
+  },
+  {
+    "id": "AI-PHISH-03",
+    "label": 1,
+    "text": "Hello Finance Team, please find the revised retainer invoice referenced during Tuesday\u2019s call. Kindly review and approve the disbursement link here: http://billing-settlement-portal.net/inv."
+  },
+  {
+    "id": "AI-PHISH-04",
+    "label": 1,
+    "text": "Hi David, I am currently between client meetings and need a quick favor handling an urgent confidentiality-sensitive vendor deposit. Are you available to process a wire transfer this afternoon?"
+  },
+  {
+    "id": "AI-PHISH-05",
+    "label": 1,
+    "text": "Notice from IT Operations: Your Microsoft 365 conditional access token expires in 6 hours. To avoid interruption to Outlook and Teams, please validate your session at http://m365-conditional-verify.com."
+  },
+  {
+    "id": "AI-PHISH-06",
+    "label": 1,
+    "text": "Good morning, HR has updated the 2026 hybrid work stipend policy. Please sign in with your employee credentials on the benefits gateway to acknowledge receipt and retain eligibility."
+  },
+  {
+    "id": "AI-PHISH-07",
+    "label": 1,
+    "text": "Hi Alex, DocuSign has shared an updated NDA amendment from Legal for your signature. Please review and sign using your corporate email credentials at http://docusign-secure-review.net/doc44."
+  },
+  {
+    "id": "AI-PHISH-08",
+    "label": 1,
+    "text": "Hello, our payroll provider requires all staff to verify their direct deposit account before the 28th due to a banking migration. Log in at https://payroll-direct-confirm.com to avoid payment delays."
+  },
+  {
+    "id": "AI-PHISH-09",
+    "label": 1,
+    "text": "Dear Team Member, IT Security detected an unverified device attempting to sync your corporate mailbox. If this was not you, confirm your identity immediately at http://mail-guard-check.org/verify."
+  },
+  {
+    "id": "AI-PHISH-10",
+    "label": 1,
+    "text": "Hi Rachel, I shared the Q1 executive compensation sheet with you via SharePoint. Please authenticate with your domain password here to view the restricted file: http://sharepoint-corp-docs.net/q1."
+  },
+  {
+    "id": "AI-PHISH-11",
+    "label": 1,
+    "text": "Hello Procurement, our bank has switched intermediary accounts for international wires. Please update our vendor profile and settle invoice #4491 using the attached portal link before end of day."
+  },
+  {
+    "id": "AI-PHISH-12",
+    "label": 1,
+    "text": "Hi there, your corporate VPN MFA token needs re-enrollment following last night\u2019s firewall upgrade. Complete the two-minute verification at https://vpn-mfa-reenroll.com to keep remote access active."
+  },
+  {
+    "id": "AI-PHISH-13",
+    "label": 1,
+    "text": "Dear Employee, you have an unread secure message from Benefits Administration regarding your 2027 health plan election. Sign in at http://benefits-portal-access.com to read and confirm."
+  },
+  {
+    "id": "AI-PHISH-14",
+    "label": 1,
+    "text": "Hi Daniel, could you pick up six digital client gift cards for our afternoon partner workshop? I am stepping onto a flight and will reimburse you through expense ops as soon as I land."
+  },
+  {
+    "id": "AI-PHISH-15",
+    "label": 1,
+    "text": "Automated Cloud Alert: Your GitHub Enterprise SSH key is scheduled for revocation in 12 hours due to policy compliance. Re-validate your developer account at http://github-corp-audit.com/keys."
+  },
+  {
+    "id": "AI-BENIGN-01",
+    "label": 0,
+    "text": "Hi team, please find attached the minutes from yesterday\u2019s architecture sync. Let me know if any action items need adjustment ahead of Thursday\u2019s sprint planning."
+  },
+  {
+    "id": "AI-BENIGN-02",
+    "label": 0,
+    "text": "Hello Sarah, the AWS monthly usage report for November is now available in our internal FinOps dashboard. No action is required unless you notice unexpected compute spikes."
+  },
+  {
+    "id": "AI-BENIGN-03",
+    "label": 0,
+    "text": "Good afternoon, reminder that the office building maintenance window is scheduled for Saturday between 08:00 and 12:00. VPN access will remain unaffected."
+  },
+  {
+    "id": "AI-BENIGN-04",
+    "label": 0,
+    "text": "Hi David, thanks for sending over the draft API specification. I left a few inline comments regarding rate limiting and error codes for your review."
+  },
+  {
+    "id": "AI-BENIGN-05",
+    "label": 0,
+    "text": "Team, please remember to submit your PTO requests for the upcoming holiday week in Workday by Wednesday afternoon so we can plan on-call coverage."
+  },
+  {
+    "id": "AI-BENIGN-06",
+    "label": 0,
+    "text": "Hello Finance, attached is the signed PDF receipt for the annual JetBrains license renewal paid via corporate card ending in 4419."
+  },
+  {
+    "id": "AI-BENIGN-07",
+    "label": 0,
+    "text": "Hi Alex, we moved tomorrow\u2019s design review from 10:00 to 11:30 in Conference Room B so the Berlin team can join comfortably."
+  },
+  {
+    "id": "AI-BENIGN-08",
+    "label": 0,
+    "text": "Good morning everyone, welcome to Maya who is joining the Data Engineering group today. Feel free to stop by the fourth floor kitchen at 10:30 for coffee and introductions."
+  },
+  {
+    "id": "AI-BENIGN-09",
+    "label": 0,
+    "text": "Hi Rachel, I merged the unit tests for the logging module into the staging branch. All 42 checks passed in CI and the release notes are updated."
+  },
+  {
+    "id": "AI-BENIGN-10",
+    "label": 0,
+    "text": "Reminder: The quarterly all-hands town hall starts at 15:00 today. Slides and the recording will be posted on the internal wiki afterward."
+  },
+  {
+    "id": "AI-BENIGN-11",
+    "label": 0,
+    "text": "Hello Support, customer ticket #19204 has been resolved after restarting the cache node. I documented the root cause in Jira for the post-mortem."
+  },
+  {
+    "id": "AI-BENIGN-12",
+    "label": 0,
+    "text": "Hi Daniel, thanks for helping onboard the new intern this morning. Let me know if you need any extra test accounts provisioned for the sandbox environment."
+  },
+  {
+    "id": "AI-BENIGN-13",
+    "label": 0,
+    "text": "Team, the cafeteria menu for next week has been updated with two new vegetarian options. Feedback can be shared with Facilities anytime."
+  },
+  {
+    "id": "AI-BENIGN-14",
+    "label": 0,
+    "text": "Hi all, please note that the staging database will undergo routine index optimization tonight at 23:00 UTC for approximately 15 minutes."
+  },
+  {
+    "id": "AI-BENIGN-15",
+    "label": 0,
+    "text": "Good afternoon, I uploaded the final slide deck for Monday\u2019s client workshop to our shared Google Drive folder. Please review your section before Sunday evening."
+  }
+]

@@ -1,1 +1,1 @@
-# phishing-soc-ai-guard package
+# phishing-soc-ai-guard core package

@@ -1,4 +1,4 @@
-Model / Hardware,Accuracy,Precision,Recall,F1-Score,100-Emails Latency (s),Throughput (emails/sec)
-Baseline (TF-IDF + LR) [CPU],0.9792,0.9814,0.9627,0.9719,0.01,10000.0
-DistilBERT [CPU],0.9903,0.9834,0.9909,0.9871,28.794,3.5
-DistilBERT [NVIDIA T4 GPU],0.9903,0.9834,0.9909,0.9871,0.169,591.2
+Model / Hardware,Accuracy,Precision,Recall,F1-Score,Batch-64 Latency (s),Throughput (emails/sec)
+Baseline (TF-IDF + LR) [CPU],0.9738,0.9801,0.9492,0.9644,0.0108,5942.3
+DistilBERT [CPU],0.9894,0.9848,0.9868,0.9858,4.5065,14.2
+DistilBERT [Tesla T4],0.9894,0.9848,0.9868,0.9858,0.1238,516.86

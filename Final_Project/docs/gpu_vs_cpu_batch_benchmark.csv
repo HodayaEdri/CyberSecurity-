@@ -1,0 +1,5 @@
+Batch Size,CPU Latency (s),CPU Throughput (emails/s),GPU Latency (s),GPU Throughput (emails/s),GPU Speedup (x)
+1,0.037,27.01,0.0064,157.15,5.82
+16,0.9712,16.47,0.0344,465.37,28.25
+32,2.6306,12.16,0.0649,492.89,40.52
+64,4.5065,14.2,0.1238,516.86,36.39
