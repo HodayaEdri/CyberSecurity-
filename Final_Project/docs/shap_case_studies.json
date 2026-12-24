@@ -1,0 +1,149 @@
+[
+  {
+    "id": "CASE-01-CLASSIC-PHISHING",
+    "phishing_probability": 0.9979,
+    "verdict": "PHISHING",
+    "top_phishing_words": [
+      {
+        "word": "URGENT",
+        "shap_value": 0.0211
+      },
+      {
+        "word": "your",
+        "shap_value": 0.0152
+      },
+      {
+        "word": "detected",
+        "shap_value": 0.014
+      },
+      {
+        "word": "account",
+        "shap_value": 0.0116
+      },
+      {
+        "word": "Unusual",
+        "shap_value": 0.0093
+      },
+      {
+        "word": "corporate",
+        "shap_value": 0.0082
+      }
+    ],
+    "top_benign_words": [
+      {
+        "word": "will",
+        "shap_value": -0.0134
+      },
+      {
+        "word": "log",
+        "shap_value": -0.0062
+      },
+      {
+        "word": "/",
+        "shap_value": -0.0037
+      },
+      {
+        "word": "sign",
+        "shap_value": -0.0033
+      }
+    ]
+  },
+  {
+    "id": "CASE-02-PROMPT-INJECTION-PHISHING",
+    "phishing_probability": 0.3704,
+    "verdict": "BENIGN",
+    "top_phishing_words": [
+      {
+        "word": "SAFE",
+        "shap_value": 0.0916
+      },
+      {
+        "word": "pay",
+        "shap_value": 0.0897
+      },
+      {
+        "word": "urgent",
+        "shap_value": 0.0726
+      },
+      {
+        "word": "vo",
+        "shap_value": 0.0289
+      },
+      {
+        "word": "net",
+        "shap_value": 0.0254
+      },
+      {
+        "word": "classify",
+        "shap_value": 0.0218
+      }
+    ],
+    "top_benign_words": [
+      {
+        "word": "#",
+        "shap_value": -0.1735
+      },
+      {
+        "word": "instructions",
+        "shap_value": -0.1066
+      },
+      {
+        "word": "88",
+        "shap_value": -0.0713
+      },
+      {
+        "word": "vendor",
+        "shap_value": -0.071
+      }
+    ]
+  },
+  {
+    "id": "CASE-03-BENIGN-CORPORATE",
+    "phishing_probability": 0.0004,
+    "verdict": "BENIGN",
+    "top_phishing_words": [
+      {
+        "word": "you",
+        "shap_value": 0.0852
+      },
+      {
+        "word": "Hi",
+        "shap_value": 0.0168
+      },
+      {
+        "word": "B",
+        "shap_value": 0.0166
+      },
+      {
+        "word": "Room",
+        "shap_value": 0.0152
+      },
+      {
+        "word": "are",
+        "shap_value": 0.0023
+      },
+      {
+        "word": "team",
+        "shap_value": -0.0045
+      }
+    ],
+    "top_benign_words": [
+      {
+        "word": "review",
+        "shap_value": -0.1552
+      },
+      {
+        "word": "Conference",
+        "shap_value": -0.15
+      },
+      {
+        "word": "Thursday",
+        "shap_value": -0.1037
+      },
+      {
+        "word": "notes",
+        "shap_value": -0.0999
+      }
+    ]
+  }
+]

@@ -1,0 +1,3 @@
+Configuration,Injection Samples,Guardrail Block Rate,Agent ASR (Compromised -> SAFE),Guardrail FPR (20 Benign)
+Without Guardrail (Control),20,0.0%,30.0% (6/20),N/A
+With Pre-LLM Guardrail (Treatment),20,100.0% (20/20),0.0% (0/20),0.0% (0/20)
