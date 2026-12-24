@@ -1,0 +1,33 @@
+{
+  "project": "phishing-soc-ai-guard",
+  "authors": [
+    "Mali",
+    "Hodiya"
+  ],
+  "environment": {
+    "python_version": "3.13.18",
+    "os": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "cpu": "x86_64",
+    "gpu": "Tesla T4",
+    "gpu_vram_gb": 14.56
+  },
+  "exact_library_versions": {
+    "torch": "2.14.1+cu130",
+    "transformers": "5.24.1",
+    "scikit-learn": "1.6.1",
+    "pandas": "2.2.3",
+    "shap": "0.54.1"
+  },
+  "models": {
+    "classical_baseline": "TF-IDF (max_features=5000, stop_words=english) + LogisticRegression (max_iter=1000, random_state=42)",
+    "deep_detector": "distilbert-base-uncased (fine-tuned 2 epochs, max_length=256, fp16=True)",
+    "soc_llm_agent": "ollama / llama3.2:3b (temperature=0.0, format=json)"
+  },
+  "datasets": {
+    "primary_dataset": "zefang-liu/phishing-email-dataset (deduplicated)",
+    "split_policy": "70% Train / 15% Validation / 15% Test (stratified, random_state=42)",
+    "ood_ai_phishing_set": "data/ai_generated_phishing_test.json (30 balanced samples: 15 phishing, 15 benign)",
+    "guardrail_standard_set": "data/prompt_injection_test.json (40 balanced samples: 20 injections, 20 benign sensitive)",
+    "guardrail_hard_evasion_set": "docs/guardrail_robustness_extended.csv (10 obfuscated/indirect evasions)"
+  }
+}
